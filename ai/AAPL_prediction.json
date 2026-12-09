@@ -1,18 +1,18 @@
 {
- "as_of_date": "2026-12-07",
- "as_of_close": 349.46,
+ "as_of_date": "2026-12-08",
+ "as_of_close": 354.05,
  "target_date": null,
- "predicted_return": 0.00373,
- "predicted_close": 350.76,
+ "predicted_return": 0.00467,
+ "predicted_close": 355.7,
  "confidence_band": [
-  327.17,
-  371.75
+  331.57,
+  376.53
  ],
  "bias_correction_applied": 0.0,
  "direction": "UP",
  "model_votes": {
-  "ridge": 0.00485,
-  "knn": 0.0039,
-  "tree": 0.00225
+  "ridge": 0.00528,
+  "knn": 0.0065,
+  "tree": 0.00148
  }
 }
